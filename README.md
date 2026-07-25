@@ -42,7 +42,7 @@ Friends!
 Ships I Really like it!
 °∆°
 ========================
-Sonamy, Silvaze, Knuxouge, Tailsmo, Sonknux, Greendow(Oc x Canon) (HEAVY SHIP), Silvisper, anything else expect darkship, proshipper!
+Sonamy, Silvaze, Knuxouge, Tailsmo, Sonknux, Greendow(Oc x Canon) (HEAVY SHIP), Silvisper, anything else expect darkship! because i hated the darkshipper..
 
 
 
