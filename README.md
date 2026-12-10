@@ -1,6 +1,6 @@
 $$ \color{#078D70}{\text{hi there! names GreenTheHedgehog!}} $$ $$ \color{#26CEAA}{\text{you can call me Green, Greenie or nicknames, no need to nicknames with inappropriate.}} $$ $$ \color{#98E8C1}{\text{i using c.ai idk why.}} $$ $$ \color{#FFFFFF}{\text{i love my friends to cuddling with me!}} $$ $$ \color{#7BADE2}{\text{i missed DJ, HE'S OFFLINE A MONTHS AGO AND GLAD HE'S ONLINE YESTERDAY I MISSED HIMMM}} $$  $$ \color{#5049CC}{\text{also no need to shy, cuddle is freely!}} $$ $$\color{#3D1A78}{\text{my birthday is 6th September!, want to gift me? Only in gmail!}} $$
 
-[Decorating my 🌲!](https://decomytree.com/home?hashedId=5vgttyXJldWb)
+[Color my tree better ig.](https://colormytree.me/2026/01M9GAGWZZR78N2TKDNDSR7TG5)
 
 <div> 
   <details>
